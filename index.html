@@ -14,11 +14,14 @@
 <svg viewBox="0 0 60 50" width="48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
 <path d="M30 40Q12 26 30 3Q48 26 30 40Z"/>
 <g id="petal"><path d="M30 40Q10 38 9 12Q18 15 22 22M30 40Q10 46 2 24L12 27M30 40Q22 48 11 41L15 38"/></g><use href="#petal" transform="translate(60) scale(-1 1)"/></svg>Bodhi</button>
-<div class="tools"><button id="sound" aria-label="Ambient sound" aria-pressed="false"><span id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="state">Sound off</span></button><button id="menu">Chapters <svg width="23" height="16" stroke="currentColor" stroke-width="1.5"><path d="M0 3H23M0 12H23"/></svg></button></div>
+<div class="tools"><button id="cc" aria-label="Subtitles" title="Subtitles" aria-pressed="true">CC</button><button id="sound" aria-label="Narration and ambience" aria-pressed="true"><span id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="state">Sound on</span></button><button id="menu">Chapters <svg width="23" height="16" stroke="currentColor" stroke-width="1.5"><path d="M0 3H23M0 12H23"/></svg></button></div>
 </header>
 <main aria-live="polite"></main>
-<footer><nav aria-label="Journey"></nav><div id="controls"><button id="prev" aria-label="Previous chapter"></button><button id="toggle"></button><button id="next" aria-label="Next chapter"></button></div></footer>
+<footer><nav aria-label="Journey"></nav><div id="controls"><button id="prev" aria-label="Previous passage"></button><button id="toggle"></button><button id="next" aria-label="Next passage"></button></div></footer>
 <dialog><button id="close" aria-label="Close">×</button><article></article></dialog>
+<audio id="voice" preload="auto" src="narration/0.mp3"></audio>
+<script src="captions.js"></script>
+<script src="atmosphere.js"></script>
 <script src="story.js"></script>
 </body></html>
 
